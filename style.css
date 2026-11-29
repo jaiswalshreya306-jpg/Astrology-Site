@@ -1,0 +1,717 @@
+
+:root {
+    --bg: #faf9fc;
+    --white: #ffffff;
+    --purple: #8874b5;
+    --purple-dark: #6e5a9c;
+    --lavender: #f0ebf8;
+    --text: #302b3b;
+    --muted: #777184;
+    --border: #e9e3f0;
+    --gold: #c5a66a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    min-height: 76px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255,255,255,0.95);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--purple-dark);
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--text);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    font-size: 13px;
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--purple-dark);
+}
+
+.nav-button {
+    background: var(--lavender);
+    color: var(--purple-dark);
+    padding: 10px 19px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.hero {
+    min-height: 570px;
+    padding: 75px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: linear-gradient(115deg, #f4f0fa, #fbf9fd 65%, #f2edf8);
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.eyebrow {
+    color: var(--purple);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero-content > p {
+    color: var(--muted);
+    max-width: 480px;
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+.primary-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 9px;
+    background: var(--purple);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: var(--purple-dark);
+    transform: translateY(-2px);
+}
+
+.hero-note {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 23px;
+}
+
+.hero-art {
+    width: 360px;
+    height: 360px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: radial-gradient(circle, #e7def3 0%, #f0eaf7 45%, #f8f5fb 70%);
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.orbit {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 1px solid #cbbddf;
+    border-radius: 50%;
+}
+
+.orbit-two {
+    width: 310px;
+    height: 310px;
+    border-style: dashed;
+    opacity: 0.7;
+}
+
+.moon {
+    font-size: 135px;
+    color: var(--purple-dark);
+    transform: rotate(-20deg);
+    text-shadow: 0 8px 25px #b8a8d4;
+}
+
+.star {
+    position: absolute;
+    color: var(--gold);
+    font-size: 27px;
+}
+
+.star-one { top: 50px; right: 70px; }
+.star-two { bottom: 80px; left: 42px; font-size: 35px; }
+.star-three { top: 125px; left: 35px; font-size: 18px; }
+
+.planet {
+    position: absolute;
+    right: 38px;
+    bottom: 65px;
+    font-size: 35px;
+    color: var(--purple);
+}
+
+.art-caption {
+    position: absolute;
+    bottom: -30px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.intro-section,
+.section-heading {
+    text-align: center;
+}
+
+.intro-section {
+    padding: 75px 20px 30px;
+}
+
+.intro-section h2,
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.intro-section p,
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.section {
+    padding: 75px 9%;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.reading-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 28px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.form-card,
+.reading-info,
+.horoscope-card,
+.compatibility-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow: 0 10px 35px rgba(66, 47, 95, 0.05);
+}
+
+.form-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    background: var(--lavender);
+    color: var(--purple-dark);
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.form-card h3,
+.reading-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.form-subtitle,
+.reading-info > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 5px 0 22px;
+}
+
+form label,
+.compat-select label,
+.horoscope-content label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 15px 0 7px;
+}
+
+.optional {
+    color: #aaa2b4;
+    font-weight: 400;
+}
+
+input,
+select {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #fcfbfd;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(136,116,181,0.1);
+}
+
+.date-fields {
+    display: grid;
+    grid-template-columns: 0.7fr 1.2fr 1fr;
+    gap: 8px;
+}
+
+.full-button {
+    width: 100%;
+    margin-top: 23px;
+}
+
+.privacy-note,
+.disclaimer {
+    color: #9991a3;
+    font-size: 11px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.reading-info {
+    background: linear-gradient(145deg, #f1ecf8, #fbf9fd);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 350px;
+}
+
+.empty-symbol {
+    font-size: 65px;
+    color: var(--purple);
+    margin-bottom: 10px;
+}
+
+.info-points {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 10px;
+}
+
+.info-points span {
+    background: white;
+    color: var(--purple-dark);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 11px;
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.result-label {
+    color: var(--purple);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.zodiac-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 17px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.zodiac-symbol {
+    font-size: 37px;
+    color: var(--purple);
+}
+
+.zodiac-badge h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.zodiac-date {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.zodiac-description,
+.message-text {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin-top: 15px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.stat-box {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.stat-box small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.stat-box strong {
+    font-size: 14px;
+    color: var(--purple-dark);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.secondary-btn {
+    border: 1px solid var(--purple);
+    color: var(--purple-dark);
+    background: white;
+    border-radius: 8px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.error-msg {
+    color: #b64b60;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.zodiac-section {
+    background: #f5f2f9;
+}
+
+.zodiac-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.zodiac-card {
+    background: white;
+    padding: 23px 15px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.zodiac-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(66,47,95,0.08);
+    border-color: #cbbde0;
+}
+
+.zodiac-card .symbol {
+    display: block;
+    font-size: 35px;
+    color: var(--purple);
+    margin-bottom: 8px;
+}
+
+.zodiac-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+.zodiac-card p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.horoscope-card {
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background: linear-gradient(120deg, #f1ecf8, white);
+}
+
+.horoscope-moon {
+    font-size: 100px;
+    color: var(--purple);
+    padding: 15px;
+}
+
+.horoscope-content {
+    flex: 1;
+}
+
+.horoscope-content h3 {
+    font-family: 'Playfair Display', serif;
+    margin-top: 20px;
+}
+
+.horoscope-content p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.compatibility-card {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+.compatibility-card .compat-select {
+    text-align: left;
+}
+
+.heart-symbol {
+    color: var(--purple);
+    font-size: 38px;
+    margin: 12px;
+}
+
+.compat-result {
+    margin-top: 20px;
+    background: var(--lavender);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.compat-result span {
+    font-size: 30px;
+    color: var(--purple);
+}
+
+.compat-result p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.quote-section {
+    text-align: center;
+    padding: 65px 20px;
+    background: #eee8f6;
+}
+
+.quote-section > span {
+    color: var(--purple);
+    font-size: 30px;
+}
+
+.quote-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin: 12px 0;
+}
+
+.quote-section p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: white;
+    border-top: 1px solid var(--border);
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+footer small {
+    color: #aaa2b4;
+    font-size: 10px;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .hero-art {
+        width: 280px;
+        height: 280px;
+    }
+
+    .orbit { width: 210px; height: 210px; }
+    .orbit-two { width: 250px; height: 250px; }
+    .moon { font-size: 100px; }
+
+    .reading-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .zodiac-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 14px 5%;
+    }
+
+    .navbar nav {
+        gap: 10px 16px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .hero-art {
+        width: 245px;
+        height: 245px;
+        margin: 20px 0 35px;
+    }
+
+    .orbit { width: 185px; height: 185px; }
+    .orbit-two { width: 220px; height: 220px; }
+    .moon { font-size: 85px; }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .intro-section h2,
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .form-card,
+    .reading-info,
+    .horoscope-card,
+    .compatibility-card {
+        padding: 22px;
+    }
+
+    .zodiac-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .horoscope-card {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .horoscope-moon {
+        font-size: 65px;
+        padding: 0;
+    }
+
+    .quote-section h2 {
+        font-size: 23px;
+    }
+}

@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrology Insights | Discover Your Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo">✦ Astro<span>Insights</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#reading">Your Reading</a>
+        <a href="#zodiac">Zodiac Signs</a>
+        <a href="#horoscope">Horoscope</a>
+        <a href="#compatibility">Compatibility</a>
+    </nav>
+    <a href="#reading" class="nav-button">Explore ✨</a>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">✧ YOUR PERSONAL ASTROLOGY GUIDE ✧</span>
+            <h1>Discover the <span>Universe</span> Within You</h1>
+            <p>Explore your zodiac sign, understand your personality and discover fun astrology insights based on your birth date.</p>
+            <a href="#reading" class="primary-button">Discover Your Sign <span>→</span></a>
+            <div class="hero-note">☾ A little cosmic inspiration for your day</div>
+        </div>
+        <div class="hero-art">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="moon">☾</div>
+            <span class="star star-one">✦</span>
+            <span class="star star-two">✧</span>
+            <span class="star star-three">✦</span>
+            <span class="planet">✧</span>
+            <div class="art-caption">The universe is full of possibilities</div>
+        </div>
+    </section>
+
+    <section class="intro-section">
+        <span class="eyebrow">EXPLORE YOUR COSMIC SIDE</span>
+        <h2>A little insight can go a long way</h2>
+        <p>Discover interesting details about your zodiac sign through a simple birth-date reading.</p>
+    </section>
+
+    <section class="reading-section section" id="reading">
+        <div class="section-heading">
+            <span class="eyebrow">✦ PERSONAL READING</span>
+            <h2>Discover Your Zodiac Sign</h2>
+            <p>Enter your birth details to explore your astrology profile.</p>
+        </div>
+
+        <div class="reading-layout">
+            <div class="form-card">
+                <div class="form-icon">☾</div>
+                <h3>Your Birth Details</h3>
+                <p class="form-subtitle">Let's discover your cosmic identity.</p>
+
+                <form id="astroForm">
+                    <label for="name">First Name</label>
+                    <input type="text" id="name" placeholder="Enter your first name" required>
+
+                    <label for="surname">Last Name <span class="optional">(Optional)</span></label>
+                    <input type="text" id="surname" placeholder="Enter your last name">
+
+                    <label>Date of Birth</label>
+                    <div class="date-fields">
+                        <input type="number" id="day" placeholder="Day" min="1" max="31" required>
+                        <select id="month" required>
+                            <option value="">Month</option>
+                            <option value="1">January</option>
+                            <option value="2">February</option>
+                            <option value="3">March</option>
+                            <option value="4">April</option>
+                            <option value="5">May</option>
+                            <option value="6">June</option>
+                            <option value="7">July</option>
+                            <option value="8">August</option>
+                            <option value="9">September</option>
+                            <option value="10">October</option>
+                            <option value="11">November</option>
+                            <option value="12">December</option>
+                        </select>
+                        <input type="number" id="year" placeholder="Year" min="1900" required>
+                    </div>
+
+                    <button type="submit" class="primary-button full-button">Reveal My Reading ✨</button>
+                    <p class="privacy-note">✧ Your details are used only to create this reading.</p>
+                </form>
+            </div>
+
+            <div class="reading-info" id="result">
+                <div class="empty-symbol">✧</div>
+                <h3>Your cosmic story starts here</h3>
+                <p>Fill in your birth details and your zodiac reading will appear here.</p>
+                <div class="info-points">
+                    <span>✦ Zodiac sign</span>
+                    <span>✦ Personality insights</span>
+                    <span>✦ Lucky number & colour</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="zodiac-section section" id="zodiac">
+        <div class="section-heading">
+            <span class="eyebrow">THE TWELVE SIGNS</span>
+            <h2>Explore Zodiac Signs</h2>
+            <p>Each sign has its own symbolism, element and traditional date range.</p>
+        </div>
+        <div class="zodiac-grid" id="zodiacGrid"></div>
+    </section>
+
+    <section class="horoscope-section section" id="horoscope">
+        <div class="section-heading">
+            <span class="eyebrow">A MOMENT OF INSPIRATION</span>
+            <h2>Your Daily Horoscope</h2>
+            <p>Select a zodiac sign to read a light-hearted daily message.</p>
+        </div>
+        <div class="horoscope-card">
+            <div class="horoscope-moon">☾</div>
+            <div class="horoscope-content">
+                <label for="horoscopeSign">Choose your zodiac sign</label>
+                <select id="horoscopeSign"></select>
+                <div id="horoscopeResult">
+                    <h3>Your cosmic message awaits</h3>
+                    <p>Select a sign to reveal your message.</p>
+                </div>
+                <button id="horoscopeBtn" class="primary-button">Reveal Horoscope ✦</button>
+                <p class="disclaimer">For fun and inspiration, not a factual prediction.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="compatibility-section section" id="compatibility">
+        <div class="section-heading">
+            <span class="eyebrow">COSMIC CONNECTIONS</span>
+            <h2>Zodiac Compatibility</h2>
+            <p>Explore a fun zodiac pairing between two signs.</p>
+        </div>
+        <div class="compatibility-card">
+            <div class="compat-select">
+                <label for="signOne">First Zodiac Sign</label>
+                <select id="signOne"></select>
+            </div>
+            <div class="heart-symbol">♡</div>
+            <div class="compat-select">
+                <label for="signTwo">Second Zodiac Sign</label>
+                <select id="signTwo"></select>
+            </div>
+            <button id="compatBtn" class="primary-button full-button">Check Compatibility ✨</button>
+            <div id="compatResult" class="compat-result">
+                <span>✧</span>
+                <p>Select two signs to explore their connection.</p>
+            </div>
+            <p class="disclaimer">Compatibility is for entertainment; real relationships depend on people, not zodiac signs.</p>
+        </div>
+    </section>
+
+    <section class="quote-section">
+        <span>✧</span>
+        <h2>"Look within, and let your light shine."</h2>
+        <p>Your journey is uniquely yours.</p>
+    </section>
+</main>
+
+<footer>
+    <a href="#" class="logo">✦ Astro<span>Insights</span></a>
+    <p>Made with curiosity and a little cosmic inspiration.</p>
+    <small>© 2026 Astrology Insights · For entertainment purposes only.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
